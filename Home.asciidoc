@@ -1,10 +1,3 @@
 Welcome to the sarvcrm wiki!
-
-
-<a href="https://www.sarvcrm.com"> نرم افزار CRM</a>
-[url: نرم افزار  CRM | https://www.sarvcrm.com]
-[url=https://www.sarvcrm.com] CRM Software[/url]
-<a href="https://www.sarvcrm.com"> Sarv CRM</a>
-'Sarv CRM':http://www.sarvcrm.com
-[Sarv CRM][https://www.sarvcrm.com]
-[Sarveno][http://www.sarveno.com]
+https://www.sarvcrm.com[نرم افزار CRM]
+https://www.sarvcrm.com[نرم افزار مدیریت ارتباط با مشتری]
